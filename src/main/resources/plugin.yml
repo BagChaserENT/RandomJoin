@@ -1,0 +1,5 @@
+name: RandomJoin
+version: 1.0.0
+author: BagChaser
+api: 1.0.0
+main: bagchaser.randomjoin.Core
